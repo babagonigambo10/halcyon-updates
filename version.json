@@ -1,0 +1,11 @@
+{
+  "id": "com.siditech.halcyon",
+  "name": "Halcyon",
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apk": "https://raw.githubusercontent.com/babagonigambo10/halcyon-updates/main/halcyon.apk",
+  "sha256": "ab05731e873248210f08486088a6662e98f084a1a6caaeb2ba673a64f5d44243",
+  "size": 38787,
+  "updated": "2026-12-29 11:32 UTC",
+  "notes": "First release: focus timer, soundscapes, breathing, study mode and session alerts."
+}
